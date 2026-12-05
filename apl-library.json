@@ -1,0 +1,20 @@
+{
+  "name": "oslo_service",
+  "package": "oslo.service",
+  "version": "1.0.0",
+  "title": "مكتبة oslo_service — مكتبة oslo_service للغة APL للغة APL",
+  "description": "مكتبة oslo_service للغة APL. كلمات عربية للغة APL تلف حزمة oslo_service.",
+  "entry": "oslo_service_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oslo.service"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oslo_service"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_service"
+}
